@@ -1,0 +1,6 @@
+{
+  "name": "BACC Antolojanahary",
+  "description": "Plateforme de consultation des résultats du BACC du Lycée Antolojanahary à Madagascar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
